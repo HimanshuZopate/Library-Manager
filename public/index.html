@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Library Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+
+    <div class="container">
+        <header>
+            <h1>📚 My Library</h1>
+            <p>Manage your reading list with a clean, glowing workspace.</p>
+        </header>
+
+        <!-- Input Section -->
+        <div class="card form-card">
+            <h3 id="form-title">Add New Book</h3>
+            <form id="book-form">
+                <input type="hidden" id="book-id">
+                <div class="form-group">
+                    <input type="text" id="title" placeholder="Book Title" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="author" placeholder="Author Name" required>
+                </div>
+                <div class="form-group">
+                    <select id="status">
+                        <option value="To Read">To Read</option>
+                        <option value="Reading">Reading</option>
+                        <option value="Read">Read</option>
+                    </select>
+                </div>
+                <button type="submit" id="submit-btn">Add Book</button>
+                <button type="button" id="cancel-btn" class="hidden">Cancel</button>
+            </form>
+        </div>
+
+        <!-- List Section -->
+        <h3 class="list-title">Your Collection</h3>
+        <div id="book-list" class="book-grid">
+            <!-- Books will be injected here by JavaScript -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
